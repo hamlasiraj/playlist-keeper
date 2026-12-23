@@ -1,5 +1,5 @@
-# Playlist Progress Saver
-
+# PlaylistKeeper
+![PlaylistKeeperBanner](screenshots/banner.jpeg)
 A lightweight Chrome extension that helps you keep your place in YouTube playlists. Track a playlist, save your current video and timestamp, and jump back to the exact point where you stopped.
 
 ## Features
