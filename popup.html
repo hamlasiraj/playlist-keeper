@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Playlist Progress Saver</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-left">
+      <span class="logo">▶</span>
+      <span class="app-name">PlaylistKeeper</span>
+      <span id="count-badge" class="count-badge"></span>
+    </div>
+    <div class="header-right">
+      <button id="settings-toggle" class="btn-icon" title="Settings">⚙️</button>
+      <button id="theme-toggle" class="btn-icon" title="Toggle theme">🌙</button>
+    </div>
+  </header>
+
+  <div class="save-section">
+    <button id="save-btn" class="btn btn-primary btn-full">⬇ Save Current Position</button>
+    <div id="status-msg" class="status-msg hidden"></div>
+  </div>
+
+  <div id="settings-panel" class="settings-panel hidden">
+    <div class="settings-title">Settings</div>
+    <div class="setting-row">
+      <span class="setting-label">Enable Auto Save</span>
+      <label class="toggle">
+        <input type="checkbox" id="auto-save-toggle" />
+        <span class="toggle-slider"></span>
+      </label>
+    </div>
+    <div class="setting-row" id="interval-row">
+      <span class="setting-label">Auto Save Interval</span>
+      <select id="interval-select" class="setting-select">
+        <option value="30">30 seconds</option>
+        <option value="60" selected>60 seconds</option>
+        <option value="120">120 seconds</option>
+        <option value="300">5 minutes</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="search-section">
+    <input id="search-input" type="text" class="search-input" placeholder="Search saved positions…" autocomplete="off" />
+  </div>
+
+  <div id="tracked-section" class="section-header hidden">
+    <span>Tracked Playlists</span>
+  </div>
+  <div id="tracked-list" class="entries-list hidden"></div>
+
+  <div id="videos-section" class="section-header hidden">
+    <span>Saved Videos</span>
+  </div>
+  <div id="entries-list" class="entries-list"></div>
+
+  <div id="empty-state" class="empty-state hidden">
+    <div class="empty-icon">🎬</div>
+    <p>No saved positions yet.</p>
+    <p class="empty-sub">Use the bookmark button on any YouTube playlist to start tracking.</p>
+  </div>
+
+  <footer class="footer">
+    <button id="export-btn" class="btn btn-ghost btn-sm">Export JSON</button>
+    <button id="import-btn" class="btn btn-ghost btn-sm">Import JSON</button>
+    <input id="import-file" type="file" accept=".json" class="hidden" />
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
