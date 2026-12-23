@@ -1,6 +1,9 @@
 # PlaylistKeeper
-![PlaylistKeeperBanner](screenshots/banner.jpeg)
+
+![PlaylistKeeper Banner](screenshots/banner.jpeg)
+
 A lightweight Chrome extension that helps you keep your place in YouTube playlists. Track a playlist, save your current video and timestamp, and jump back to the exact point where you stopped.
+
 
 ## Features
 
@@ -77,14 +80,17 @@ Auto Save checks open YouTube watch tabs and asks the content script to save pro
 ## Project structure
 
 ```text
-playlist-progress-saver/
+playlist-keeper/
 ├── manifest.json
 ├── background.js
 ├── content.js
 ├── popup.html
 ├── popup.css
 ├── popup.js
-└── icons/
-    ├── icon16.png
-    ├── icon48.png
-    └── icon128.png
+├── README.md
+├── icons/
+│   ├── icon16.png
+│   ├── icon48.png
+│   └── icon128.png
+└── screenshots/
+    └── banner.jpeg
